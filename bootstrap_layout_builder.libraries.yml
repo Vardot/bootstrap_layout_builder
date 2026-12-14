@@ -5,3 +5,7 @@ layout_builder_form_style:
       css/layout-tab-styles.css: { }
   js:
     js/layout-tab-scripts.js: { }
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/once
